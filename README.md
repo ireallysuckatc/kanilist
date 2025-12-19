@@ -53,10 +53,10 @@ It interacts with the AniList GraphQL API to fetch lists (like "Watching", "Comp
     - Tokyo Ghoul
     ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! If you want to add features, feel free to fork and submit a pull request.
 
-## 📄 License
+## License
 
 [MIT](LICENSE)
